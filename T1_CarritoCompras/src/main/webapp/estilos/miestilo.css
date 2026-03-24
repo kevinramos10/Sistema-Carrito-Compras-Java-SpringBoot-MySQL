@@ -1,0 +1,27 @@
+root { 
+    display: block;
+}
+
+h1.estilo1{
+    font-family: Verdana;
+    font-size: large;
+    color: coral;
+    background-color: cornsilk;
+}
+
+h1.estilo2{
+    font-family: Tahoma;
+    font-size: x-large;
+    color: blue;
+    background-color: cornsilk;
+}
+
+table.estilo01{
+    border-color: blue;
+    border: darkred;
+    background-color: bisque;
+    font-family: Calibri;
+    font-size: medium;
+}
+
+

@@ -1,0 +1,14 @@
+# Eclipse / Java
+.metadata/
+Servers/
+
+# Tomcat
+apache-tomcat-9.0.89/
+
+# Build
+target/
+bin/
+
+# Otros
+*.log
+*.class
